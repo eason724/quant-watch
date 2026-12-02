@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-02 00:47:22",
+ "updated": "2026-12-03 06:11:01",
  "quotes": [
   {
    "symbol": "510300",
    "secid": "1.510300",
    "name": "沪深300ETF华泰柏瑞",
-   "price": 4.159,
-   "pct_chg": -0.57,
-   "prev_close": 4.183,
-   "time": "2026-12-02 00:47:20"
+   "price": 4.151,
+   "pct_chg": -0.19,
+   "prev_close": 4.159,
+   "time": "2026-12-03 06:11:00"
   },
   {
    "symbol": "510500",
    "secid": "1.510500",
    "name": "中证500ETF南方",
-   "price": 6.538,
-   "pct_chg": -0.86,
-   "prev_close": 6.595,
-   "time": "2026-12-02 00:47:20"
+   "price": 6.605,
+   "pct_chg": 1.02,
+   "prev_close": 6.538,
+   "time": "2026-12-03 06:11:00"
   },
   {
    "symbol": "159915",
    "secid": "0.159915",
    "name": "创业板ETF易方达",
-   "price": 2.486,
-   "pct_chg": -2.78,
-   "prev_close": 2.557,
-   "time": "2026-12-02 00:47:20"
+   "price": 2.5,
+   "pct_chg": 0.56,
+   "prev_close": 2.486,
+   "time": "2026-12-03 06:11:00"
   },
   {
    "symbol": "518880",
    "secid": "1.518880",
    "name": "黄金ETF华安",
-   "price": 7.411,
-   "pct_chg": -0.42,
-   "prev_close": 7.442,
-   "time": "2026-12-02 00:47:20"
+   "price": 7.348,
+   "pct_chg": -0.85,
+   "prev_close": 7.411,
+   "time": "2026-12-03 06:11:00"
   },
   {
    "symbol": "600519",
    "secid": "1.600519",
    "name": "贵州茅台",
-   "price": 1481.06,
-   "pct_chg": 1.06,
-   "prev_close": 1465.5,
-   "time": "2026-12-02 00:47:20"
+   "price": 1481.78,
+   "pct_chg": 0.05,
+   "prev_close": 1481.06,
+   "time": "2026-12-03 06:11:00"
   },
   {
    "symbol": "SPY",
    "secid": "107.SPY",
    "name": "标普500ETF-SPDR",
-   "price": 738.381,
-   "pct_chg": 0.75,
-   "prev_close": 732.92,
-   "time": "2026-12-02 00:47:20"
+   "price": 738.86,
+   "pct_chg": -0.03,
+   "prev_close": 739.05,
+   "time": "2026-12-03 06:11:00"
   },
   {
    "symbol": "QQQ",
    "secid": "105.QQQ",
    "name": "纳斯达克100ETF-Invesco",
-   "price": 667.335,
-   "pct_chg": 1.4,
-   "prev_close": 658.15,
-   "time": "2026-12-02 00:47:20"
+   "price": 666.26,
+   "pct_chg": -0.56,
+   "prev_close": 670.01,
+   "time": "2026-12-03 06:11:00"
   }
  ],
  "strategies": [
@@ -71,39 +71,27 @@
    "target": {
     "510300": 0.0
    },
-   "reason": "MA10=4.062 ↓ MA30=4.103"
+   "reason": "MA10=4.072 ↓ MA30=4.102"
   },
   {
    "name": "动量轮动·ETF池",
-   "target": {
-    "159915": 1.0
-   },
-   "reason": "动量最强: 159915 近20日 +3.5%"
+   "target": {},
+   "reason": "池内标的动量全部走弱，空仓回避"
   },
   {
    "name": "双均线·SPY",
    "target": {
     "SPY": 0.0
    },
-   "reason": "MA10=722.567 ↓ MA30=745.986"
+   "reason": "MA10=723.280 ↓ MA30=745.003"
   }
  ],
  "account": {
   "capital": 100000.0,
-  "cash": 254.57,
-  "equity": 97705.77,
-  "total_return": -0.0229,
-  "positions": [
-   {
-    "symbol": "159915",
-    "name": "创业板ETF易方达",
-    "shares": 39200,
-    "avg_cost": 2.557,
-    "price": 2.486,
-    "value": 97451.2,
-    "pct": 99.7
-   }
-  ],
+  "cash": 98249.67,
+  "equity": 98249.67,
+  "total_return": -0.0175,
+  "positions": [],
   "equity_history": [
    {
     "date": "2026-11-11",
@@ -168,11 +156,40 @@
    {
     "date": "2026-12-02",
     "equity": 97705.77
+   },
+   {
+    "date": "2026-12-03",
+    "equity": 98249.67
    }
   ]
  },
- "signals_today": [],
+ "signals_today": [
+  {
+   "side": "卖出",
+   "symbol": "159915",
+   "name": "创业板ETF易方达",
+   "shares": 39200,
+   "price": 2.5,
+   "value": 98000.0,
+   "fee": 4.9,
+   "strategy": "动量轮动·ETF池",
+   "reason": "池内标的动量全部走弱，空仓回避",
+   "time": "2026-12-03 06:11:01"
+  }
+ ],
  "signals_recent": [
+  {
+   "side": "卖出",
+   "symbol": "159915",
+   "name": "创业板ETF易方达",
+   "shares": 39200,
+   "price": 2.5,
+   "value": 98000.0,
+   "fee": 4.9,
+   "strategy": "动量轮动·ETF池",
+   "reason": "池内标的动量全部走弱，空仓回避",
+   "time": "2026-12-03 06:11:01"
+  },
   {
    "side": "买入",
    "symbol": "159915",
