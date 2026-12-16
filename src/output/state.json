@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-16 03:53:50",
+ "updated": "2026-12-16 19:57:54",
  "quotes": [
   {
    "symbol": "510300",
    "secid": "1.510300",
    "name": "沪深300ETF华泰柏瑞",
-   "price": 4.065,
-   "pct_chg": -0.12,
-   "prev_close": 4.07,
-   "time": "2026-12-16 03:53:49"
+   "price": 4.071,
+   "pct_chg": 0.15,
+   "prev_close": 4.065,
+   "time": "2026-12-16 19:57:52"
   },
   {
    "symbol": "510500",
    "secid": "1.510500",
    "name": "中证500ETF南方",
-   "price": 6.6,
-   "pct_chg": 0.53,
-   "prev_close": 6.565,
-   "time": "2026-12-16 03:53:49"
+   "price": 6.614,
+   "pct_chg": 0.21,
+   "prev_close": 6.6,
+   "time": "2026-12-16 19:57:52"
   },
   {
    "symbol": "159915",
    "secid": "0.159915",
    "name": "创业板ETF易方达",
-   "price": 2.346,
-   "pct_chg": 0.26,
-   "prev_close": 2.34,
-   "time": "2026-12-16 03:53:49"
+   "price": 2.378,
+   "pct_chg": 1.36,
+   "prev_close": 2.346,
+   "time": "2026-12-16 19:57:52"
   },
   {
    "symbol": "518880",
    "secid": "1.518880",
    "name": "黄金ETF华安",
-   "price": 7.563,
-   "pct_chg": -0.15,
-   "prev_close": 7.574,
-   "time": "2026-12-16 03:53:49"
+   "price": 7.546,
+   "pct_chg": -0.22,
+   "prev_close": 7.563,
+   "time": "2026-12-16 19:57:52"
   },
   {
    "symbol": "600519",
    "secid": "1.600519",
    "name": "贵州茅台",
-   "price": 1525.0,
-   "pct_chg": -0.96,
-   "prev_close": 1539.8,
-   "time": "2026-12-16 03:53:49"
+   "price": 1514.02,
+   "pct_chg": -0.72,
+   "prev_close": 1525.0,
+   "time": "2026-12-16 19:57:52"
   },
   {
    "symbol": "SPY",
    "secid": "107.SPY",
    "name": "标普500ETF-SPDR",
-   "price": 693.16,
-   "pct_chg": -0.61,
+   "price": 688.57,
+   "pct_chg": -1.27,
    "prev_close": 697.43,
-   "time": "2026-12-16 03:53:49"
+   "time": "2026-12-16 19:57:52"
   },
   {
    "symbol": "QQQ",
    "secid": "105.QQQ",
    "name": "纳斯达克100ETF-Invesco",
-   "price": 631.96,
-   "pct_chg": 0.03,
+   "price": 626.53,
+   "pct_chg": -0.83,
    "prev_close": 631.8,
-   "time": "2026-12-16 03:53:49"
+   "time": "2026-12-16 19:57:52"
   }
  ],
  "strategies": [
@@ -71,36 +71,36 @@
    "target": {
     "510300": 0.0
    },
-   "reason": "MA10=4.088 ↓ MA30=4.090"
+   "reason": "MA10=4.080 ↓ MA30=4.087"
   },
   {
    "name": "动量轮动·ETF池",
    "target": {
     "510500": 1.0
    },
-   "reason": "动量最强: 510500 近20日 +4.5%"
+   "reason": "动量最强: 510500 近20日 +4.8%"
   },
   {
    "name": "双均线·SPY",
    "target": {
     "SPY": 0.0
    },
-   "reason": "MA10=717.577 ↓ MA30=730.182"
+   "reason": "MA10=717.116 ↓ MA30=730.028"
   }
  ],
  "account": {
   "capital": 100000.0,
   "cash": 418.77,
-  "equity": 92158.77,
-  "total_return": -0.0784,
+  "equity": 92353.37,
+  "total_return": -0.0765,
   "positions": [
    {
     "symbol": "510500",
     "name": "中证500ETF南方",
     "shares": 13900,
     "avg_cost": 6.6,
-    "price": 6.6,
-    "value": 91740.0,
+    "price": 6.614,
+    "value": 91934.6,
     "pct": 99.5
    }
   ],
@@ -199,24 +199,11 @@
    },
    {
     "date": "2026-12-16",
-    "equity": 92158.77
+    "equity": 92353.37
    }
   ]
  },
- "signals_today": [
-  {
-   "side": "买入",
-   "symbol": "510500",
-   "name": "中证500ETF南方",
-   "shares": 13900,
-   "price": 6.6,
-   "value": 91740.0,
-   "fee": 4.59,
-   "strategy": "动量轮动·ETF池",
-   "reason": "动量最强: 510500 近20日 +4.5%",
-   "time": "2026-12-16 03:53:50"
-  }
- ],
+ "signals_today": [],
  "signals_recent": [
   {
    "side": "买入",
