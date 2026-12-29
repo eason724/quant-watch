@@ -8,3 +8,4 @@
 {"side": "卖出", "symbol": "510300", "name": "沪深300ETF华泰柏瑞", "shares": 22600, "price": 4.07, "value": 91982.0, "fee": 4.6, "strategy": "动量轮动·ETF池", "reason": "动量最强: 510500 近20日 +3.6%", "time": "2026-12-14 22:59:17"}
 {"side": "买入", "symbol": "510500", "name": "中证500ETF南方", "shares": 13900, "price": 6.6, "value": 91740.0, "fee": 4.59, "strategy": "动量轮动·ETF池", "reason": "动量最强: 510500 近20日 +4.5%", "time": "2026-12-16 03:53:50"}
 {"side": "卖出", "symbol": "510500", "name": "中证500ETF南方", "shares": 13900, "price": 6.365, "value": 88473.5, "fee": 4.42, "strategy": "动量轮动·ETF池", "reason": "池内标的动量全部走弱，空仓回避", "time": "2026-12-25 15:09:53"}
+{"side": "买入", "symbol": "SPY", "name": "标普500ETF-SPDR", "shares": 120, "price": 736.35, "value": 88362.0, "fee": 0, "strategy": "双均线·SPY", "reason": "MA10=724.103 ↑ MA30=722.998", "time": "2026-12-30 00:02:15"}
